@@ -1,0 +1,40 @@
+body {
+  background-color: #f0f2f5;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding-top: 50px;
+}
+
+/* Selects our 'card' div and makes it look like a white box with shadow */
+.card {
+  background-color: white;
+  width: 350px;
+  margin: 0 auto; /* Centers the box */
+  padding: 20px;
+  border-radius: 10px; /* Rounds the corners */
+  box-shadow: 0px 4px 8px gray; /* Adds a nice shadow */
+}
+
+/* Styles the input box */
+input[type="number"] {
+  width: 50%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* Styles the button */
+button {
+  background-color: #007bff; /* Blue color */
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Makes the button darker when the mouse hovers over it */
+button:hover {
+  background-color: #0056b3;
+}

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Simple web page</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="card">
+            <h2>NEB Result Checker</h2>
+    
+            <p>Enter your Computer Science marks:</p>
+    
+            <!-- We give IDs to elements so JavaScript can find them later -->
+            <input type="number" id="marksInput" placeholder="e.g. 75">
+    
+            <!-- onclick tells the button to wake up JavaScript! -->
+            <button onclick="checkResult()">Check Result</button>
+    
+            <!-- This heading is empty right now. JS will put text here later! -->
+            <h3 id="finalMessage"></h3>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>

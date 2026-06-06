@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Simple web page</title>
+        <style>
+            /* Selects the whole background */
+            body {
+             background-color: #f0f2f5;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding-top: 50px;
+            }
+
+            /* Selects our 'card' div and makes it look like a white box with shadow */
+            .card {
+            background-color: white;
+            width: 350px;
+            margin: 0 auto; /* Centers the box */
+            padding: 20px;
+            border-radius: 10px; /* Rounds the corners */
+            box-shadow: 0px 4px 8px gray; /* Adds a nice shadow */
+            }
+
+            /* Styles the input box */
+            input[type="number"] {
+            width: 50%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            }
+
+            /* Styles the button */
+            button {
+            background-color: #007bff; /* Blue color */
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            }
+
+            /* Makes the button darker when the mouse hovers over it */
+            button:hover {
+            background-color: #0056b3;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="card">
+            <h2>NEB Result Checker</h2>
+    
+            <p>Enter your Computer Science marks:</p>
+    
+            <!-- We give IDs to elements so JavaScript can find them later -->
+            <input type="number" id="marksInput" placeholder="e.g. 75">
+    
+            <!-- onclick tells the button to wake up JavaScript! -->
+            <button onclick="checkResult()">Check Result</button>
+    
+            <!-- This heading is empty right now. JS will put text here later! -->
+            <h3 id="finalMessage"></h3>
+        </div>
+        <script>
+            // This is the function that runs when the button is clicked
+            function checkResult() {
+        
+            // 1. Grab the value the user typed in the input box
+            let marks = document.getElementById("marksInput").value;
+        
+            // 2. Grab the empty <h3> tag where we will show the result
+            let outputBox = document.getElementById("finalMessage");
+
+            // 3. Logic: If the input is empty, tell them to type something
+            if (marks == "") {
+                outputBox.innerHTML = "Please enter your marks!";
+                outputBox.style.color = "black";
+            }
+            // 4. Logic: If marks are 35 or more (Pass)
+            else if (marks >= 35) {
+                outputBox.innerHTML = "Congratulations! You PASSED.";
+                outputBox.style.color = "green"; // CSS via JavaScript!
+            }
+            // 5. Logic: If marks are less than 35 (Fail)
+            else {
+                outputBox.innerHTML = "Sorry, you FAILED. Try again!";
+                outputBox.style.color = "red"; // CSS via JavaScript!
+            }
+        }
+        </script>
+    </body>
+</html>
